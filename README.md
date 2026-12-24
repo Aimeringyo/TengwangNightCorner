@@ -6,6 +6,13 @@
 
 [播放 24 秒演示片](Evidence/Video/TengwangNight_VR_Demo_v1.mp4)
 
+## 下载 Windows 独立演示版
+
+- [GitHub Releases v1.0-demo](https://github.com/Aimeringyo/TengwangNightCorner/releases/tag/v1.0-demo)
+- [直接下载 TengwangNightCorner_Windows64.zip](https://github.com/Aimeringyo/TengwangNightCorner/releases/download/v1.0-demo/TengwangNightCorner_Windows64.zip)
+
+解压整个压缩包后双击 `TengwangNightCorner.exe`。按 `Space` 切换高亮，按 `Esc` 退出。
+
 - 1280 × 720，25 fps，H.264 MP4
 - 600 帧 / 24 秒
 - 镜头：全景 → 左侧斜角 → 楼阁与中央灯笼近景 → 菲涅尔高亮 → 返回全景
