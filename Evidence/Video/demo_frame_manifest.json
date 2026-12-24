@@ -1,0 +1,11 @@
+﻿{
+    "project": "Tengwang Pavilion Night VR Exhibition Corner - Demo Sequence v1",
+    "width": 1280,
+    "height": 720,
+    "fps": 25,
+    "frameCount": 600,
+    "durationSeconds": 24.0,
+    "frameDirectory": "C:\\Users\\Aimer\\Desktop\\求职有关\\TengwangVR_Project\\Evidence\\Video\\frames",
+    "firstFrame": "C:\\Users\\Aimer\\Desktop\\求职有关\\TengwangVR_Project\\Evidence\\Video\\frames\\frame_0001.png",
+    "lastFrame": "C:\\Users\\Aimer\\Desktop\\求职有关\\TengwangVR_Project\\Evidence\\Video\\frames\\frame_0600.png"
+}

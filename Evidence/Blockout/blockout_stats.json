@@ -1,0 +1,166 @@
+{
+  "project": "Tengwang Pavilion Night VR Exhibition Corner - Blockout v0.3 Hierarchy + Static Batch",
+  "blender_version": "5.0.1",
+  "mesh_objects": 36,
+  "vertices": 6136,
+  "triangles_estimate": 11894,
+  "static_batches": [
+    {
+      "object": "StaticBatch_AntiqueGold",
+      "joined_from": 13
+    },
+    {
+      "object": "StaticBatch_ScrollPaper",
+      "joined_from": 2
+    },
+    {
+      "object": "StaticBatch_StoneBase",
+      "joined_from": 4
+    },
+    {
+      "object": "StaticBatch_WallPlaster",
+      "joined_from": 3
+    },
+    {
+      "object": "StaticBatch_WoodDark",
+      "joined_from": 21
+    },
+    {
+      "object": "StaticBatch_WoodRed",
+      "joined_from": 11
+    }
+  ],
+  "tower_structure": [
+    {
+      "name": "Tower_Miniature",
+      "parent": "Exhibit_PavilionAssembly"
+    },
+    {
+      "name": "Pavilion_Base",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Tier1_Body",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Tier1_Roof",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Tier2_Body",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Tier2_Roof",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Tier3_Body",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Tier3_Roof",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_FinialBase",
+      "parent": "Tower_Miniature"
+    },
+    {
+      "name": "Mini_Finial",
+      "parent": "Tower_Miniature"
+    }
+  ],
+  "lantern_structure": [
+    {
+      "name": "Lantern_Left_Group",
+      "parent": "TengwangNightCorner"
+    },
+    {
+      "name": "Lantern_Left_BottomCap",
+      "parent": "Lantern_Left_Group"
+    },
+    {
+      "name": "Lantern_Left_Cord",
+      "parent": "Lantern_Left_Group"
+    },
+    {
+      "name": "Lantern_Left_Paper",
+      "parent": "Lantern_Left_Group"
+    },
+    {
+      "name": "Lantern_Left_Tassel",
+      "parent": "Lantern_Left_Group"
+    },
+    {
+      "name": "Lantern_Left_TopCap",
+      "parent": "Lantern_Left_Group"
+    },
+    {
+      "name": "Lantern_Right_Group",
+      "parent": "TengwangNightCorner"
+    },
+    {
+      "name": "Lantern_Right_BottomCap",
+      "parent": "Lantern_Right_Group"
+    },
+    {
+      "name": "Lantern_Right_Cord",
+      "parent": "Lantern_Right_Group"
+    },
+    {
+      "name": "Lantern_Right_Paper",
+      "parent": "Lantern_Right_Group"
+    },
+    {
+      "name": "Lantern_Right_Tassel",
+      "parent": "Lantern_Right_Group"
+    },
+    {
+      "name": "Lantern_Right_TopCap",
+      "parent": "Lantern_Right_Group"
+    },
+    {
+      "name": "Lantern_Back_Group",
+      "parent": "TengwangNightCorner"
+    },
+    {
+      "name": "Lantern_Back_BottomCap",
+      "parent": "Lantern_Back_Group"
+    },
+    {
+      "name": "Lantern_Back_Cord",
+      "parent": "Lantern_Back_Group"
+    },
+    {
+      "name": "Lantern_Back_Paper",
+      "parent": "Lantern_Back_Group"
+    },
+    {
+      "name": "Lantern_Back_Tassel",
+      "parent": "Lantern_Back_Group"
+    },
+    {
+      "name": "Lantern_Back_TopCap",
+      "parent": "Lantern_Back_Group"
+    }
+  ],
+  "materials": [
+    "M_AntiqueGold",
+    "M_LanternPaper",
+    "M_MoonDisk",
+    "M_NightWindow",
+    "M_RoofTile",
+    "M_RugCrimson",
+    "M_ScrollPaper",
+    "M_StoneBase",
+    "M_StoneFloor",
+    "M_WallPlaster",
+    "M_WoodDark",
+    "M_WoodRed"
+  ],
+  "preview": "C:\\Users\\Aimer\\Desktop\\求职有关\\TengwangVR_Project\\Evidence\\Blockout\\TengwangNight_Corner_preview.png",
+  "blend": "C:\\Users\\Aimer\\Desktop\\求职有关\\TengwangVR_Project\\Blender\\TengwangNight_Corner.blend",
+  "fbx": "C:\\Users\\Aimer\\Desktop\\求职有关\\TengwangVR_Project\\Blender\\Export\\TengwangNight_Corner.fbx"
+}
