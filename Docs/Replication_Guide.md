@@ -11,7 +11,7 @@
 - Unity 冷月光、暖灯笼、展台重点光。
 - 木纹、抹灰、石材的 1K PBR 贴图。
 - 菲涅尔选中高亮 Shader 与空格切换。
-- 反射探针、后处理、静态合批、MSAA 8× 和各向异性过滤。
+- 反射探针、后处理、按材质合并网格（Blender Join）、MSAA 8× 和各向异性过滤。
 - 4–6 张截图、24 秒演示片和真实性能数据。
 
 参考实现放在 `TengwangVR_Project/Blender/build_tengwang_corner.py` 与 `D:/unity project/TengwangVR/Assets/Editor/BuildTengwangScene.cs`。建议自己写完一阶段后再对照参考，不要从头照着抄。
@@ -228,21 +228,22 @@ emission = _RimColor.rgb * fresnel * _RimIntensity;
 
 ---
 
-## 阶段 7：静态合批与抗锯齿
+## 阶段 7：按材质合并网格与抗锯齿
 
 ### 要理解
 
 - 同材质静态物体拆分过细会增加渲染对象和提交开销。
-- 动态/可交互主体要保留层级，不能为了合批全部粘成一块。
+- 动态/可交互主体要保留层级，不能为了减少对象数全部粘成一块。
+- 本项目是在 Blender 阶段用脚本 Join 按材质合并后导出 FBX，不是 Unity 的 Static Batching（场景里 StaticEditorFlags 未开启）。
 - 共面重叠会产生 Z-fighting，表现为角点闪烁。
 
 ### 你要做
 
-1. 将塔、展台、灯笼设为不可合批的保护组。
-2. 其他静态物体按材质合并；本项目中 54 个对象合成 6 批。
+1. 把塔、展台、灯笼设为保护组，不参与合并。
+2. 其他静态物体按材质合并；本项目中 54 个对象合成 6 个。
 3. 检查窗框转角、格栅交叉、圆环与格栅是否共面或穿插。
 4. 把所有画质档位设 MSAA 8×，开启 Force Enable 各向异性过滤。
-5. 统计合批前后的渲染对象与三角面。
+5. 统计合并前后的渲染对象与三角面。
 
 ### 验收
 
@@ -280,7 +281,7 @@ emission = _RimColor.rgb * fresnel * _RimIntensity;
 | 阶段 3–4 | 2 小时 | 冷月光 + 暖灯笼 + 反射/后处理 |
 | 阶段 5 | 2–3 小时 | 三套 PBR 材质 |
 | 阶段 6 | 2 小时 | 可切换菲涅尔高亮 |
-| 阶段 7 | 1–2 小时 | 合批与抗锯齿修正 |
+| 阶段 7 | 1–2 小时 | 网格合并与抗锯齿修正 |
 | 阶段 8 | 1–2 小时 | 截图、视频、数据记录 |
 
 ## 卡住时怎么问我
@@ -308,6 +309,6 @@ emission = _RimColor.rgb * fresnel * _RimIntensity;
 - Roughness 如何进入 Unity Standard 的光滑度通道？
 - 菲涅尔公式中 `dot(normal, viewDir)` 的含义是什么？
 - 为什么用 MaterialPropertyBlock，而不是直接改材质？
-- 为什么塔和灯笼不能一起静态合批？
+- 为什么塔和灯笼不能一起合并？
 - MSAA 与各向异性过滤各自解决什么问题？
 - 哪项优化减少了三角面，哪项优化减少了渲染对象？
