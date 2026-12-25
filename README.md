@@ -113,4 +113,4 @@ Tengwang.Editor.RenderTengwangDemo.Render
 
 ## 资产许可
 
-外部纹理许可见 [Docs/ASSET_SOURCES.md](Docs/ASSET_SOURCES.md)。项目内自行生成的几何、Shader、脚本、截图、视频与文档由作者保留权利；后续可根据作者选择添加开源许可。
+外部纹理许可见 [Docs/ASSET_SOURCES.md](Docs/ASSET_SOURCES.md)。项目内自行生成的几何、Shader、脚本、截图、视频与文档由作者保留所有权利（All rights reserved），暂未添加开源许可；如需引用或转载请联系作者。
